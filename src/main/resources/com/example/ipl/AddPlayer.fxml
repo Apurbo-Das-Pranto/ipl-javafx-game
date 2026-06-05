@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="600.0" prefWidth="800.0" style="-fx-background-color: #ffffff;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ipl.AddPlayerController">
+   <children>
+      <!-- Top Bar with IPL Logo -->
+      <HBox layoutX="0.0" layoutY="0.0" prefHeight="80.0" prefWidth="800.0" style="-fx-background-color: #800000;">
+         <children>
+            <Text fill="#ffffff" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-weight: bold;" text="Add Player" textAlignment="CENTER" wrappingWidth="812.3999633789062">
+               <font>
+                  <Font size="36.0" />
+               </font>
+            </Text>
+         </children>
+      </HBox>
+
+      <!-- Input Fields and Labels -->
+      <TextField fx:id="Name" layoutX="400.0" layoutY="123.0" prefHeight="30.0" prefWidth="300.0" promptText="Name" />
+      <TextField fx:id="Country" layoutX="400.0" layoutY="172.0" prefHeight="30.0" prefWidth="300.0" promptText="Country" />
+      <TextField fx:id="Position" layoutX="400.0" layoutY="221.0" prefHeight="30.0" prefWidth="300.0" promptText="Position" />
+      <TextField fx:id="Height" layoutX="400.0" layoutY="269.0" prefHeight="30.0" prefWidth="300.0" promptText="Height" />
+      <TextField fx:id="Age" layoutX="400.0" layoutY="318.0" prefHeight="30.0" prefWidth="300.0" promptText="Age" />
+      <TextField fx:id="Salary" layoutX="400.0" layoutY="364.0" prefHeight="30.0" prefWidth="300.0" promptText="Weekly Salary" />
+      <TextField fx:id="Number" layoutX="400.0" layoutY="410.0" prefHeight="30.0" prefWidth="300.0" promptText="Joursey Number (-1 for none)" />
+      <TextField fx:id="Club" layoutX="400.0" layoutY="456.0" prefHeight="30.0" prefWidth="300.0" promptText="Club" />
+
+      <!-- Buttons -->
+      <Button layoutX="666.0" layoutY="540.0" mnemonicParsing="false" onAction="#mainMenu" prefHeight="40.0" prefWidth="120.0" text="Back" />
+      <Button layoutX="490.0" layoutY="500.0" mnemonicParsing="false" onAction="#addPlayers" prefHeight="40.0" prefWidth="120.0" style="-fx-background-color: #008000; -fx-text-fill: white;" text="Submit" />
+      <ImageView fitHeight="167.0" fitWidth="222.0" layoutX="68.0" layoutY="197.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@iplLogo.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="clubNameLabel" layoutX="38.0" layoutY="378.0" prefHeight="63.0" prefWidth="326.0" style="-fx-font-weight: bold;" textFill="#800000">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ButtonBar?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ipl.CountryWiseCountController">
+   <children>
+      <TableView fx:id="table" layoutX="10.0" layoutY="58.0" prefHeight="274.0" prefWidth="582.0">
+        <columns>
+          <TableColumn fx:id="country" prefWidth="294.4000244140625" text="Country" />
+          <TableColumn fx:id="count" prefWidth="287.20001220703125" text="Count" />
+        </columns>
+      </TableView>
+      <ButtonBar layoutX="386.0" layoutY="346.0" prefHeight="40.0" prefWidth="200.0">
+        <buttons>
+          <Button mnemonicParsing="false" onAction="#Back" text="Back" />
+        </buttons>
+      </ButtonBar>
+   </children>
+</AnchorPane>

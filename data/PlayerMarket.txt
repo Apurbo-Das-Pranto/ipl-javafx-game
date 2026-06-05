@@ -1,0 +1,4 @@
+Venkatesh Iyer,India,29,1.88,Kolkata Knight Riders,Allrounder,19,16000000
+Litton Das,Bangladesh,30,1.7,Sunrisers Hyderabad,Wicketkeeper,16,10000000
+Andre Russell,West Indies,36,1.88,Sunrisers Hyderabad,Allrounder,-1,18000000
+

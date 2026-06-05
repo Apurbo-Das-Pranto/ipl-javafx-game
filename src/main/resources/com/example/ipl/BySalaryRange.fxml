@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="550.0" prefWidth="889.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ipl.MainController">
+    <children>
+        <VBox alignment="CENTER" layoutY="-1.0" prefHeight="550.0" prefWidth="439.0" style="-fx-background-color: #8a2be2; -fx-border-color: black; -fx-border-width: 2;">
+            <children>
+                <ImageView fitHeight="144.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@iplLogo.png" />
+                    </image>
+                </ImageView>
+                <Label fx:id="clubNameLabel" style="-fx-font-size: 36px; -fx-font-weight: bold; -fx-text-fill: white;" />
+            </children>
+        </VBox>
+        <Label layoutX="460.0" layoutY="120.0" style="-fx-font-size: 18px; -fx-text-fill: #333;" text="Enter Minimum Salary:" />
+        <TextField fx:id="minimumSalary" layoutX="460.0" layoutY="150.0" prefWidth="300.0" promptText="Enter minimum salary here..." style="-fx-font-size: 16px; -fx-background-color: #f0f0f0; -fx-border-color: #333; -fx-border-width: 1;" />
+        <Label layoutX="460.0" layoutY="210.0" style="-fx-font-size: 18px; -fx-text-fill: #333;" text="Enter Maximum Salary:" />
+        <TextField fx:id="maximumSalary" layoutX="460.0" layoutY="240.0" prefWidth="300.0" promptText="Enter maximum salary here..." style="-fx-font-size: 16px; -fx-background-color: #f0f0f0; -fx-border-color: #333; -fx-border-width: 1;" />
+        <Button layoutX="460.0" layoutY="300.0" mnemonicParsing="false" onAction="#showPlayerBySalary" prefHeight="40.0" prefWidth="120.0" style="-fx-background-color: #32cd32; -fx-text-fill: white; -fx-font-size: 18px;" text="Confirm" />
+        <Button layoutX="640.0" layoutY="300.0" mnemonicParsing="false" onAction="#playerSearch" prefHeight="40.0" prefWidth="120.0" style="-fx-background-color: #ff4500; -fx-text-fill: white; -fx-font-size: 18px;" text="Back" />
+    </children>
+</AnchorPane>
